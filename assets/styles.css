@@ -1,0 +1,551 @@
+/* CareerSphere AI — Modern Dark Aurora SaaS Theme */
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&family=JetBrains+Mono:wght@500;700&display=swap');
+
+:root {
+    --bg-base: #040814;
+    --bg-surface: #0A1122;
+    --bg-card: rgba(15, 25, 48, 0.82);
+    --border-subtle: rgba(56, 189, 248, 0.16);
+    --border-glow: rgba(56, 189, 248, 0.36);
+    --text-primary: #F8FAFC;
+    --text-secondary: #94A3B8;
+}
+
+html, body, [class*="css"] {
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    color: var(--text-primary);
+}
+
+h1, h2, h3, .cs-hero-title, .cs-card-title {
+    font-family: 'Plus Jakarta Sans', 'Inter', sans-serif;
+}
+
+/* Aurora Dark Backdrop */
+.stApp {
+    background:
+        radial-gradient(ellipse 75% 45% at 85% -5%, rgba(56, 189, 248, 0.18), transparent 60%),
+        radial-gradient(ellipse 65% 45% at 12% 5%, rgba(99, 102, 241, 0.18), transparent 58%),
+        radial-gradient(ellipse 50% 35% at 50% 100%, rgba(37, 99, 235, 0.12), transparent 60%),
+        #040814;
+}
+
+.block-container {
+    padding-top: 1.25rem !important;
+    padding-bottom: 2.5rem !important;
+    padding-left: 2rem !important;
+    padding-right: 2rem !important;
+    max-width: 100% !important;
+}
+
+#MainMenu { visibility: hidden; }
+footer { visibility: hidden; }
+header[data-testid="stHeader"] {
+    background: rgba(4, 8, 20, 0.72);
+    backdrop-filter: blur(10px);
+}
+
+/* Auth Split-Screen Portal */
+.cs-auth-showcase {
+    background: linear-gradient(145deg, rgba(14, 24, 52, 0.94), rgba(9, 15, 34, 0.96));
+    border: 1px solid rgba(56, 189, 248, 0.24);
+    border-radius: 20px;
+    padding: 2rem 2rem 1.7rem 2rem;
+    box-shadow: 0 22px 50px rgba(2, 6, 23, 0.65);
+}
+
+.cs-auth-pill-top {
+    display: inline-block;
+    padding: 0.28rem 0.75rem;
+    border-radius: 999px;
+    font-size: 0.72rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    color: #7DD3FC;
+    background: rgba(56, 189, 248, 0.12);
+    border: 1px solid rgba(56, 189, 248, 0.30);
+}
+
+.cs-auth-agent-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0.75rem;
+    margin-bottom: 1.25rem;
+}
+
+.cs-auth-agent-tile {
+    background: rgba(8, 14, 30, 0.85);
+    border: 1px solid rgba(148, 163, 184, 0.14);
+    border-radius: 12px;
+    padding: 0.85rem 0.95rem;
+}
+
+.cs-auth-tile-title {
+    font-weight: 700;
+    font-size: 0.88rem;
+    color: #F8FAFC;
+    margin-bottom: 0.25rem;
+}
+
+.cs-auth-tile-desc {
+    font-size: 0.77rem;
+    color: #94A3B8;
+    line-height: 1.45;
+}
+
+.cs-auth-stats {
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+    flex-wrap: wrap;
+    font-size: 0.80rem;
+    color: #94A3B8;
+    padding-top: 0.85rem;
+    border-top: 1px solid rgba(148, 163, 184, 0.15);
+}
+
+.cs-auth-stats b {
+    color: #38BDF8;
+}
+
+.cs-auth-header {
+    background: rgba(13, 22, 46, 0.90);
+    border: 1px solid rgba(56, 189, 248, 0.22);
+    border-radius: 16px;
+    padding: 1.15rem 1.35rem;
+    margin-bottom: 0.9rem;
+}
+
+/* Sidebar */
+section[data-testid="stSidebar"] {
+    background: linear-gradient(180deg, #070D1D 0%, #050914 100%);
+    border-right: 1px solid rgba(56, 189, 248, 0.14);
+}
+
+.cs-brand-box {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    padding: 0.7rem 0.8rem;
+    background: linear-gradient(135deg, rgba(37, 99, 235, 0.24), rgba(99, 102, 241, 0.14));
+    border: 1px solid rgba(56, 189, 248, 0.28);
+    border-radius: 14px;
+    margin-bottom: 0.8rem;
+}
+
+.cs-brand-logo {
+    width: 40px;
+    height: 40px;
+    border-radius: 11px;
+    background: linear-gradient(135deg, #38BDF8, #4F46E5);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 800;
+    font-size: 1.05rem;
+    color: #FFFFFF;
+    box-shadow: 0 6px 18px rgba(56, 189, 248, 0.35);
+    flex-shrink: 0;
+}
+
+.cs-brand-name {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    font-weight: 800;
+    font-size: 1.05rem;
+    color: #F8FAFC;
+    line-height: 1.15;
+}
+
+.cs-brand-tag {
+    font-size: 0.71rem;
+    color: #7DD3FC;
+}
+
+.cs-sidebar-student {
+    background: rgba(15, 25, 48, 0.88);
+    border: 1px solid rgba(56, 189, 248, 0.20);
+    border-radius: 12px;
+    padding: 0.75rem 0.85rem;
+    margin-bottom: 0.7rem;
+}
+
+.cs-sidebar-student-role {
+    font-size: 0.76rem;
+    color: #94A3B8;
+    margin-top: 0.2rem;
+}
+
+section[data-testid="stSidebar"] div[role="radiogroup"] {
+    gap: 0.22rem;
+}
+
+section[data-testid="stSidebar"] div[role="radiogroup"] label {
+    background: transparent;
+    border-radius: 10px;
+    padding: 0.42rem 0.65rem;
+    border: 1px solid transparent;
+}
+
+section[data-testid="stSidebar"] div[role="radiogroup"] label:hover {
+    background: rgba(56, 189, 248, 0.08);
+    border-color: rgba(56, 189, 248, 0.20);
+}
+
+section[data-testid="stSidebar"] div[role="radiogroup"] label:has(input:checked) {
+    background: linear-gradient(90deg, rgba(37, 99, 235, 0.36), rgba(99, 102, 241, 0.16));
+    border-color: rgba(56, 189, 248, 0.48);
+    box-shadow: inset 3px 0 0 #38BDF8;
+}
+
+/* Top Breadcrumb Command Bar */
+.cs-topbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0.5rem 0.95rem;
+    background: rgba(10, 17, 34, 0.82);
+    border: 1px solid rgba(56, 189, 248, 0.16);
+    border-radius: 12px;
+    margin-bottom: 0.9rem;
+    font-size: 0.80rem;
+    color: #94A3B8;
+}
+
+.cs-topbar strong {
+    color: #F8FAFC;
+}
+
+/* Hero Banner with SVG Ring */
+.cs-hero {
+    background: linear-gradient(125deg, rgba(14, 27, 58, 0.96) 0%, rgba(20, 39, 82, 0.94) 55%, rgba(28, 39, 94, 0.92) 100%);
+    border: 1px solid rgba(56, 189, 248, 0.28);
+    border-radius: 18px;
+    padding: 1.35rem 1.7rem;
+    margin-bottom: 1.2rem;
+    box-shadow: 0 14px 36px rgba(2, 6, 23, 0.52);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1.25rem;
+    flex-wrap: wrap;
+}
+
+.cs-hero-left {
+    display: flex;
+    align-items: center;
+    gap: 1.05rem;
+}
+
+.cs-avatar {
+    width: 54px;
+    height: 54px;
+    border-radius: 15px;
+    background: linear-gradient(135deg, #2563EB, #38BDF8);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    font-weight: 800;
+    font-size: 1.2rem;
+    color: #FFFFFF;
+    box-shadow: 0 8px 20px rgba(56, 189, 248, 0.30);
+    flex-shrink: 0;
+}
+
+.cs-hero-eyebrow {
+    font-size: 0.71rem;
+    font-weight: 700;
+    letter-spacing: 0.09em;
+    text-transform: uppercase;
+    color: #38BDF8;
+    margin-bottom: 0.2rem;
+}
+
+.cs-hero-title {
+    font-size: 1.55rem;
+    font-weight: 800;
+    color: #F8FAFC;
+    margin: 0 0 0.22rem 0;
+    line-height: 1.2;
+}
+
+.cs-hero-subtitle {
+    font-size: 0.89rem;
+    color: #CBD5E1;
+    margin: 0;
+}
+
+.cs-ring-wrap {
+    display: flex;
+    align-items: center;
+    gap: 0.85rem;
+    background: rgba(6, 11, 24, 0.62);
+    border: 1px solid rgba(56, 189, 248, 0.28);
+    border-radius: 14px;
+    padding: 0.55rem 0.95rem;
+}
+
+/* KPI Metric Cards */
+.cs-kpi-card {
+    background: linear-gradient(180deg, rgba(17, 29, 55, 0.95) 0%, rgba(11, 20, 40, 0.95) 100%);
+    border: 1px solid rgba(56, 189, 248, 0.18);
+    border-top: 3px solid var(--kpi-accent, #38BDF8);
+    border-radius: 14px;
+    padding: 0.9rem 0.95rem 0.85rem 0.95rem;
+    margin-bottom: 0.85rem;
+    box-shadow: 0 8px 24px rgba(2, 6, 23, 0.36);
+    overflow: hidden;
+}
+
+.cs-kpi-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 0.35rem;
+    margin-bottom: 0.45rem;
+}
+
+.cs-kpi-label {
+    font-size: 0.68rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    color: #94A3B8;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.cs-kpi-icon {
+    font-size: 0.64rem;
+    font-weight: 700;
+    padding: 0.14rem 0.4rem;
+    border-radius: 6px;
+    background: rgba(56, 189, 248, 0.12);
+    color: var(--kpi-accent, #38BDF8);
+    flex-shrink: 0;
+}
+
+.cs-kpi-value {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: clamp(1.25rem, 1.55vw, 1.62rem);
+    font-weight: 700;
+    color: #F8FAFC;
+    line-height: 1.15;
+    white-space: nowrap;
+}
+
+.cs-kpi-delta {
+    font-size: 0.79rem;
+    color: #94A3B8;
+    margin-top: 0.25rem;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.cs-progress-track {
+    width: 100%;
+    height: 6px;
+    background: rgba(148, 163, 184, 0.16);
+    border-radius: 999px;
+    overflow: hidden;
+    margin-top: 0.58rem;
+}
+
+.cs-progress-fill {
+    height: 100%;
+    border-radius: 999px;
+    background: var(--kpi-accent, #38BDF8);
+}
+
+/* Multi-Agent Mesh Strip */
+.cs-agent-strip {
+    display: grid;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    gap: 0.7rem;
+    margin: 0.35rem 0 1.15rem 0;
+}
+
+@media (max-width: 980px) {
+    .cs-agent-strip {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+    .cs-auth-agent-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+.cs-agent-node {
+    background: rgba(12, 21, 42, 0.92);
+    border: 1px solid rgba(56, 189, 248, 0.18);
+    border-radius: 13px;
+    padding: 0.75rem 0.9rem;
+}
+
+.cs-agent-node-head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    font-size: 0.82rem;
+    font-weight: 700;
+    color: #F8FAFC;
+    margin-bottom: 0.22rem;
+}
+
+.cs-status-dot {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: #10B981;
+    box-shadow: 0 0 8px rgba(16, 185, 129, 0.85);
+    display: inline-block;
+}
+
+.cs-agent-node-role {
+    font-size: 0.74rem;
+    color: #94A3B8;
+}
+
+/* Cards & List Items */
+.cs-card {
+    background: linear-gradient(180deg, rgba(16, 27, 51, 0.94) 0%, rgba(11, 20, 40, 0.94) 100%);
+    border: 1px solid rgba(56, 189, 248, 0.18);
+    border-radius: 15px;
+    padding: 1.05rem 1.2rem;
+    margin-bottom: 0.9rem;
+    box-shadow: 0 8px 22px rgba(2, 6, 23, 0.30);
+}
+
+.cs-card-title {
+    font-size: 1.02rem;
+    font-weight: 700;
+    color: #F8FAFC;
+    margin-bottom: 0.55rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.cs-list-item {
+    background: rgba(9, 16, 33, 0.78);
+    border: 1px solid rgba(148, 163, 184, 0.14);
+    border-left: 3px solid var(--item-accent, #38BDF8);
+    border-radius: 11px;
+    padding: 0.72rem 0.88rem;
+    margin-bottom: 0.55rem;
+}
+
+.cs-muted {
+    color: #94A3B8;
+    font-size: 0.83rem;
+}
+
+/* Badges */
+.cs-badge {
+    display: inline-block;
+    padding: 0.2rem 0.62rem;
+    border-radius: 999px;
+    font-size: 0.73rem;
+    font-weight: 600;
+    margin: 0.15rem 0.28rem 0.15rem 0;
+    border: 1px solid transparent;
+}
+
+.cs-badge-blue {
+    background-color: rgba(56, 189, 248, 0.14);
+    color: #7DD3FC;
+    border-color: rgba(56, 189, 248, 0.35);
+}
+
+.cs-badge-green {
+    background-color: rgba(16, 185, 129, 0.15);
+    color: #6EE7B7;
+    border-color: rgba(16, 185, 129, 0.35);
+}
+
+.cs-badge-amber {
+    background-color: rgba(245, 158, 11, 0.15);
+    color: #FCD34D;
+    border-color: rgba(245, 158, 11, 0.35);
+}
+
+.cs-badge-red {
+    background-color: rgba(239, 68, 68, 0.15);
+    color: #FCA5A5;
+    border-color: rgba(239, 68, 68, 0.35);
+}
+
+.cs-badge-indigo {
+    background-color: rgba(129, 140, 248, 0.16);
+    color: #C7D2FE;
+    border-color: rgba(129, 140, 248, 0.38);
+}
+
+/* Inputs, Buttons, Tabs */
+.stTextInput > div > div > input,
+.stTextArea > div > div > textarea,
+.stSelectbox > div > div {
+    background-color: rgba(9, 16, 33, 0.92) !important;
+    border-color: rgba(56, 189, 248, 0.24) !important;
+    border-radius: 10px !important;
+    color: #F8FAFC !important;
+}
+
+.stButton > button {
+    border-radius: 10px;
+    font-weight: 600;
+    border: 1px solid rgba(56, 189, 248, 0.28);
+    background-color: #101E3B;
+    color: #F1F5F9;
+}
+
+.stButton > button:hover {
+    border-color: #38BDF8;
+    background-color: #162950;
+}
+
+.stButton > button[kind="primary"] {
+    background: linear-gradient(135deg, #2563EB, #4F46E5);
+    border-color: #60A5FA;
+    color: #FFFFFF;
+    box-shadow: 0 5px 16px rgba(37, 99, 235, 0.38);
+}
+
+.stTabs [data-baseweb="tab-list"] {
+    gap: 0.45rem;
+    background: rgba(9, 16, 33, 0.90);
+    padding: 0.35rem;
+    border-radius: 12px;
+    border: 1px solid rgba(56, 189, 248, 0.18);
+}
+
+.stTabs [data-baseweb="tab"] {
+    border-radius: 8px;
+    padding: 0.45rem 0.95rem;
+    color: #94A3B8;
+    font-weight: 600;
+}
+
+.stTabs [aria-selected="true"] {
+    background: linear-gradient(135deg, rgba(37, 99, 235, 0.44), rgba(99, 102, 241, 0.22)) !important;
+    color: #F8FAFC !important;
+}
+
+div[data-testid="stExpander"] {
+    background-color: rgba(11, 19, 38, 0.92);
+    border: 1px solid rgba(56, 189, 248, 0.18);
+    border-radius: 12px;
+}
+
+div[data-testid="stMetric"] {
+    background: rgba(14, 24, 48, 0.88);
+    border: 1px solid rgba(56, 189, 248, 0.18);
+    border-radius: 12px;
+    padding: 0.75rem 0.95rem;
+}
+
+div[data-testid="stDataFrame"] {
+    border: 1px solid rgba(56, 189, 248, 0.20);
+    border-radius: 12px;
+}
