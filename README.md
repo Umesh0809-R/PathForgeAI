@@ -1,5 +1,12 @@
 # CareerSphere AI
 
+## Live Demo
+
+[Click here to run CareerSphere AI](https://pathforgeai-zxmvuewdnnrwfnrmryybs9.streamlit.app/)
+
+## Source Code
+This repository contains the complete source code.
+
 **A Multi-Agent Intelligent Student Career Guidance, Recruitment, Library Recommendation, and Autonomous Task Management System**
 
 CareerSphere AI is a 100% locally executable Python + Streamlit multi-agent artificial intelligence platform designed to help students and job seekers manage career preparation, resume-to-job matching, targeted technical reading, and autonomous task scheduling under one coordinated intelligence.
